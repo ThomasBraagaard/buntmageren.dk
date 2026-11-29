@@ -7,8 +7,8 @@
   --dark: #1e1a19;
   --on-dark: #f3f1ee;
   --radius: 4px;
-  --phone-bg: #1d1b1a;   /* farve på telefonknappen i menuen */
-  --phone-text: #ffffff; /* tekstfarve på telefonknappen */
+  --phone-bg: #D5AD5F;   /* farve på telefonknappen i menuen */
+  --phone-text: #1d1b1a; /* tekstfarve på telefonknappen */
   --sans: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
   --serif: "Newsreader", Georgia, "Times New Roman", serif;
 }
