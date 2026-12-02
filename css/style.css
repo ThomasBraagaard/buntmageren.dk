@@ -154,6 +154,8 @@ header {
 /* Footer */
 footer { background: var(--dark); color: var(--on-dark); padding: 4rem 0 2rem; }
 .footer-inner { display: flex; justify-content: space-between; gap: 2rem; flex-wrap: wrap; }
+.footer-logo { display: flex; align-items: center; gap: 1rem; }
+.footer-logo img { width: 56px; height: 56px; object-fit: contain; background: #fff; border-radius: 10px; padding: 6px; }
 .footer-brand { font-family: var(--serif); font-size: 1.6rem; margin: 0 0 .4rem; }
 .footer-sub { color: #b9b4b0; margin: 0; }
 .footer-contact { display: flex; flex-direction: column; gap: .3rem; }
