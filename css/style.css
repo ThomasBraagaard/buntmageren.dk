@@ -9,6 +9,7 @@
   --radius: 4px;
   --phone-bg: #D5AD5F;   /* farve på telefonknappen i menuen */
   --phone-text: #1d1b1a; /* tekstfarve på telefonknappen */
+  --focus-on-dark: #f0ce88;
   --sans: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
   --serif: "Newsreader", Georgia, "Times New Roman", serif;
 }
@@ -27,6 +28,7 @@ body {
 img { max-width: 100%; display: block; }
 a { color: inherit; }
 :focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+.banner :focus-visible, footer :focus-visible { outline-color: var(--focus-on-dark); }
 
 .wrap { width: min(1120px, 100% - 3rem); margin-inline: auto; }
 .skip { position: absolute; left: -999px; }
@@ -120,7 +122,9 @@ header {
 .pair article { border-top: 1px solid var(--line); padding-top: 1.5rem; }
 .pair h3 { margin-bottom: .6rem; }
 .pair p { color: var(--muted); }
-.tile-media.wide { aspect-ratio: 4 / 3; margin-bottom: 0; }
+/* Beskær billedviserens knapper nederst i pelsfotoet. */
+.tile-media.wide { aspect-ratio: 970 / 310; margin-bottom: 0; }
+.tile-media.wide img { height: auto; }
 
 /* Statement */
 .statement { background: var(--tint); padding: clamp(4rem, 9vw, 7rem) 0; text-align: center; }
