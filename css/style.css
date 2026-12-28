@@ -122,9 +122,8 @@ header {
 .pair article { border-top: 1px solid var(--line); padding-top: 1.5rem; }
 .pair h3 { margin-bottom: .6rem; }
 .pair p { color: var(--muted); }
-/* Beskær billedviserens knapper nederst i pelsfotoet. */
-.tile-media.wide { aspect-ratio: 970 / 310; margin-bottom: 0; }
-.tile-media.wide img { height: auto; }
+.tile-media.wide { aspect-ratio: 4 / 5; margin-bottom: 0; }
+.tile-media.wide img { object-position: center top; }
 
 /* Statement */
 .statement { background: var(--tint); padding: clamp(4rem, 9vw, 7rem) 0; text-align: center; }
