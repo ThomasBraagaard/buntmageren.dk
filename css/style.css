@@ -118,11 +118,12 @@ header {
 .tile p { color: var(--muted); }
 
 /* Reparation / tilretning */
-.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: start; }
+.repair-services { display: grid; gap: 1.5rem; }
 .pair article { border-top: 1px solid var(--line); padding-top: 1.5rem; }
 .pair h3 { margin-bottom: .6rem; }
-.pair p { color: var(--muted); }
-.pair .tile-media { grid-column: 1 / -1; aspect-ratio: 4 / 3; margin-bottom: 0; }
+.pair p { color: var(--muted); margin: 0; }
+.pair .tile-media { aspect-ratio: 4 / 3; margin-bottom: 0; }
 .tile-media.wide { aspect-ratio: 4 / 5; margin-bottom: 0; }
 .tile-media.wide img { object-position: center top; }
 
